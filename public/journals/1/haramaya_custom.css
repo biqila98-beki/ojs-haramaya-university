@@ -1,0 +1,199 @@
+/**
+ * Haramaya University Journal of Research - Custom Stylesheet
+ * Colors: Green (#1a5c38) + Gold (#d4a017) + White
+ * Matching Haramaya University official branding
+ */
+
+/* ============================
+   HEADER - Green Background
+   ============================ */
+.pkp_structure_head,
+.pkp_site_name_wrapper,
+header.pkp_structure_head {
+    background-color: #1a5c38 !important;
+    border-bottom: 4px solid #d4a017 !important;
+}
+
+/* Site/Journal Title */
+.pkp_site_name a,
+.pkp_site_name,
+.site_name {
+    color: #ffffff !important;
+    font-weight: 700 !important;
+    font-size: 1.5rem !important;
+    text-shadow: 1px 1px 3px rgba(0,0,0,0.3);
+}
+
+/* ============================
+   NAVIGATION MENU
+   ============================ */
+.pkp_navigation_primary,
+nav.pkp_navigation_primary {
+    background-color: #1a5c38 !important;
+}
+
+.pkp_navigation_primary a,
+.pkp_navigation_primary .pkp_nav_item > a {
+    color: #ffffff !important;
+    font-weight: 600 !important;
+}
+
+.pkp_navigation_primary a:hover,
+.pkp_navigation_primary .pkp_nav_item > a:hover,
+.pkp_navigation_primary .pkp_nav_item.active > a {
+    color: #d4a017 !important;
+    background-color: rgba(255,255,255,0.1) !important;
+}
+
+/* Dropdown menus */
+.pkp_navigation_primary .dropdown-menu {
+    background-color: #1a5c38 !important;
+    border: 1px solid #d4a017 !important;
+}
+
+.pkp_navigation_primary .dropdown-menu a {
+    color: #fff !important;
+}
+
+.pkp_navigation_primary .dropdown-menu a:hover {
+    color: #d4a017 !important;
+    background-color: rgba(255,255,255,0.15) !important;
+}
+
+/* ============================
+   PRIMARY ACCENT COLOR (Links)
+   ============================ */
+a,
+a:link,
+a:visited {
+    color: #1a5c38 !important;
+}
+
+a:hover,
+a:focus {
+    color: #d4a017 !important;
+}
+
+/* Buttons */
+.pkp_button_primary,
+.btn-primary,
+button[type="submit"],
+input[type="submit"] {
+    background-color: #1a5c38 !important;
+    border-color: #1a5c38 !important;
+    color: #ffffff !important;
+}
+
+.pkp_button_primary:hover,
+.btn-primary:hover,
+button[type="submit"]:hover,
+input[type="submit"]:hover {
+    background-color: #d4a017 !important;
+    border-color: #d4a017 !important;
+    color: #ffffff !important;
+}
+
+/* ============================
+   HOMEPAGE HEADER / BANNER
+   ============================ */
+.pkp_structure_head .header_wrapper,
+.site_slogan {
+    color: #d4a017 !important;
+    font-style: italic;
+}
+
+/* ============================
+   SECTION HEADINGS
+   ============================ */
+h1, h2, h3,
+.pkp_page_title,
+.section_title {
+    color: #1a5c38;
+}
+
+/* Journal Home page - highlighted sections */
+.pkp_helpers_text_center h2,
+.section_id h2 {
+    border-bottom: 2px solid #d4a017;
+    padding-bottom: 8px;
+}
+
+/* ============================
+   SIDEBAR
+   ============================ */
+.pkp_sidebar .block {
+    border-left: 3px solid #d4a017 !important;
+}
+
+.pkp_sidebar .block_title,
+.pkp_block .block_title {
+    background-color: #1a5c38 !important;
+    color: #ffffff !important;
+    padding: 8px 12px;
+    border-radius: 3px 3px 0 0;
+}
+
+/* ============================
+   FOOTER
+   ============================ */
+.pkp_structure_footer,
+footer.pkp_structure_footer {
+    background-color: #1a5c38 !important;
+    border-top: 4px solid #d4a017 !important;
+    color: #ffffff !important;
+}
+
+.pkp_structure_footer a,
+.pkp_structure_footer p,
+.pkp_structure_footer span {
+    color: #ffffff !important;
+}
+
+.pkp_structure_footer a:hover {
+    color: #d4a017 !important;
+}
+
+/* ============================
+   LOGO in HEADER
+   ============================ */
+.pkp_structure_head img,
+.site_logo img,
+.context_logo img {
+    max-height: 100px !important;
+    width: auto !important;
+}
+
+/* ============================
+   ISSUE / ARTICLE Cards
+   ============================ */
+.obj_issue_summary .cover,
+.obj_article_summary {
+    border-top: 3px solid #1a5c38;
+}
+
+.obj_article_summary .title a:hover {
+    color: #d4a017 !important;
+}
+
+/* ============================
+   BREADCRUMB
+   ============================ */
+.pkp_breadcrumbs a {
+    color: #1a5c38 !important;
+}
+
+.pkp_breadcrumbs .separator {
+    color: #d4a017;
+}
+
+/* ============================
+   UNIVERSITY BANNER TEXT
+   ============================ */
+.pkp_site_name_wrapper::after {
+    content: "Yuuniversiitii Haramaayaa | Haramaya University";
+    display: block;
+    color: #d4a017;
+    font-size: 0.85rem;
+    font-style: italic;
+    margin-top: 2px;
+}
